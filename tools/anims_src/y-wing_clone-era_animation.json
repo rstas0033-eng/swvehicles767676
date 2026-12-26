@@ -1,0 +1,760 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.y-wing_clone-era.flying_close": {
+			"loop": true,
+			"animation_length": 0.76,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_rightcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_leftcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"sw_pitch": {
+					"rotation": ["query.target_x_rotation", 0, 0] }, "main": {
+					"rotation": [0, 0, "Math.max(-80, Math.min(80, v.smooth_yaw))"]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "y-wing_interior"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.flying_far": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_rightcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_leftcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"sw_pitch": {
+					"rotation": ["query.target_x_rotation", 0, 0] }, "main": {
+					"rotation": [0, 0, "Math.max(-80, Math.min(80, v.smooth_yaw))"]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "y-wing_exterior"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.crashing": {
+			"loop": true,
+			"animation_length": 0.95833,
+			"bones": {
+				"swl_rightcannon_0": {"rotation":[-10,0,0]},
+				"swl_rightcannon_1": {"rotation":[0,0,"-((Math.abs(query.anim_time * 93) *4.045))"]},
+				"swl_leftcannon_0": {"rotation":[-10,0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-((Math.abs(query.anim_time * 93) *4.045))"]},
+				"main": {
+					"rotation": [10, 0, "(Math.abs(query.anim_time * 93) *4.045)"]
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "high_damage",
+					"locator": "mainbody"
+				},
+				"0.0417": {
+					"effect": "high_damage",
+					"locator": "leftstrut"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.setup": {
+			"animation_length": 5,
+			"bones": {
+				"Hatch": {
+					"rotation": {
+						"0.0": [-90, 0, 0],
+						"1.0": [0, 0, 0]
+					}
+				},
+				"rightArm": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.125": [-15, 0, 0],
+						"0.2083": [-15, 0, 0],
+						"0.5": [-47.43351, -11.2261, 68.41075],
+						"0.6667": [-15, 0, 0],
+						"0.9583": [-47.43351, -11.2261, 68.41075],
+						"1.0417": [-15, 0, 0],
+						"1.25": [0, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 1, 0],
+						"0.2083": [2.8, 1, -5.5],
+						"1.0": [2.8, 1, -5.5],
+						"1.0417": [2.2, -0.5, -3.7],
+						"1.0833": [2.2, -0.5, -4.8],
+						"1.25": [0, 0, 0]
+					}
+				},
+				"leftArm": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.75": [-20, 0, 0],
+						"0.9167": [-20, 0, 0],
+						"1.0417": [-20, 0, 0],
+						"1.2083": [-20, 0, 0],
+						"1.5": [0, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.75": [-1, 0, -4],
+						"0.9167": [-2, -1, -5],
+						"1.0417": [-1, -2, -4],
+						"1.2083": [-2, -2.4, -4.1625],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"center_console": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"shield_scanner": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"radar_scanner": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"shield_level": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"speed": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": ["0.4 * (0.6 * q.health/q.max_health)", 1, 1]
+					}
+				},
+				"speed2": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [0, 0, 0]
+					}
+				},
+				"shield_levels2": {
+					"scale": {
+						"0.0": [0, 0, 0],
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"blasterheatbar": {
+					"rotation": {
+						"1.0": [180, 0, 0],
+						"1.0833": [0, 0, 0],
+						"1.1667": [180, 0, 0],
+						"1.25": [0, 0, 0]
+					},
+					"position": {
+						"1.2917": [0, 0, 0],
+						"1.5": [2.3, 0, 0]
+					},
+					"scale": {
+						"1.25": [1, 1, 1],
+						"1.2917": [1, 1, 1],
+						"1.5": [0, 1, 1]
+					}
+				},
+				"frontleftgearflap": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.0417": [-5.60046, -0.24121, 15.28344],
+						"2.0833": [-11.07632, 3.29866, 30.23278],
+						"2.125": [-15.38898, 6.8489, 45.34408],
+						"2.1667": [-19.14568, 11.18312, 60.16462],
+						"2.2083": [-21.36926, 16.59113, 75.12303],
+						"2.25": [-22.5, 22.5, 90]
+					}
+				},
+				"frontrightgearflap": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.0417": [-5.6005, -0.2412, -15.2834],
+						"2.0833": [-11.07632, -3.2987, -30.2328],
+						"2.125": [-15.38898, -6.8489, -45.3441],
+						"2.1667": [-19.14568, -11.1831, -60.1646],
+						"2.2083": [-21.36926, -16.5911, -75.123],
+						"2.25": [-22.5, -22.5, -90]
+					}
+				},
+				"flgmain": {
+					"rotation": {
+						"1.25": [0, 0, 0],
+						"1.75": [-70.5, 0, 0]
+					},
+					"position": {
+						"1.25": [0, 0, 0],
+						"1.75": [0, 0, 21]
+					}
+				},
+				"FLGbase": {
+					"rotation": {
+						"1.25": [0, 0, 0],
+						"1.75": [50, 0, 0]
+					},
+					"position": {
+						"1.25": [0, 0, 0],
+						"1.75": [0, 0, 0]
+					}
+				},
+				"canopy": {
+					"rotation": {
+						"0.6667": [0, 0, 0],
+						"2.375": [0, 0, 90]
+					}
+				},
+				"leftgearflap": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.25": [0, 0, 80]
+					}
+				},
+				"rightgearflap": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.25": [0, 0, -80]
+					}
+				},
+				"rightgearmain": {
+					"rotation": {
+						"1.25": [0, 0, 0],
+						"1.75": [-67, 0, 0]
+					}
+				},
+				"rightfoot": {
+					"rotation": {
+						"1.25": [0, 0, 0],
+						"1.75": [67.5, 0, 0]
+					}
+				},
+				"leftgearflap2": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.25": [0, 0, -80]
+					}
+				},
+				"rightgearflap2": {
+					"rotation": {
+						"2.0": [0, 0, 0],
+						"2.25": [0, 0, 80]
+					}
+				},
+				"leftgearmain": {
+					"rotation": {
+						"1.25": [0, 0, 0],
+						"1.75": [-67, 0, 0]
+					}
+				},
+				"leftfoot": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"1.25": [0, 0, 0],
+						"1.75": [67.5, 0, 0]
+					}
+				},
+				"rightengineflame": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, 26],
+						"1.0": [0, 0, 23]
+					}
+				},
+				"leftengineflame": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, 26],
+						"1.0": [0, 0, 23]
+					}
+				},
+				"R2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, 42.5, 0],
+						"0.5": [0, 42.5, 0],
+						"1.0": [0, -42.5, 0],
+						"1.25": [0, -42.5, 0],
+						"1.75": [0, -180, 0],
+						"2.0": [0, -180, 0],
+						"2.5": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "y-wing_startup"
+				},
+				"0.5": {
+					"effect": "a-wing_canopy"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.on": {
+			"loop": true,
+			"animation_length": 1,
+			"bones": {
+				"frontleftgearflap": {
+					"rotation": [-22.5, 22.5, 90]
+				},
+				"frontrightgearflap": {
+					"rotation": [-22.5, -22.5, -90]
+				},
+				"flgmain": {
+					"rotation": [-70.5, 0, 0],
+					"position": [0, 0, 21]
+				},
+				"FLGbase": {
+					"rotation": [50, 0, 0],
+					"position": [0, 0, 0]
+				},
+				"canopy": {
+					"rotation": [0, 0, 90]
+				},
+				"leftgearflap": {
+					"rotation": [0, 0, 80]
+				},
+				"rightgearflap": {
+					"rotation": [0, 0, -80]
+				},
+				"rightgearmain": {
+					"rotation": [-67, 0, 0]
+				},
+				"rightfoot": {
+					"rotation": [67.5, 0, 0]
+				},
+				"leftgearflap2": {
+					"rotation": [0, 0, -80]
+				},
+				"rightgearflap2": {
+					"rotation": [0, 0, 80]
+				},
+				"leftgearmain": {
+					"rotation": [-67, 0, 0]
+				},
+				"leftfoot": {
+					"rotation": [67.5, 0, 0]
+				},
+				"rightengineflame": {
+					"position": [0, 0, 23]
+				},
+				"leftengineflame": {
+					"position": [0, 0, 23]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "y-wing_idle"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.off": {
+			"loop": true,
+			"bones": {
+				"center_console": {
+					"scale": 0
+				},
+				"shield_scanner": {
+					"scale": 0
+				},
+				"radar_scanner": {
+					"scale": 0
+				},
+				"shield_level": {
+					"scale": 0
+				},
+				"shield_levels": {
+					"scale": 0
+				},
+				"speed": {
+					"scale": 0
+				},
+				"speed2": {
+					"scale": 0
+				},
+				"blasterheatbar": {
+					"rotation": [180, 0, 0]
+				},
+				"shield_levels2": {
+					"scale": 0
+				}
+			}
+		},
+		"animation.y-wing_clone-era.parked_off": {
+			"animation_length": 5.1,
+			"bones": {
+				"Hatch": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"1.0": [-90, 0, 0]
+					}
+				},
+				"center_console": {
+					"scale": 0
+				},
+				"shield_scanner": {
+					"scale": 0
+				},
+				"radar_scanner": {
+					"scale": 0
+				},
+				"shield_level": {
+					"scale": 0
+				},
+				"shield_levels": {
+					"scale": 0
+				},
+				"speed": {
+					"scale": 0
+				},
+				"speed2": {
+					"scale": 0
+				},
+				"blasterheatbar": {
+					"rotation": [180, 0, 0]
+				},
+				"shield_levels2": {
+					"scale": 0
+				},
+				"canopy": {
+					"rotation": {
+						"0.3": [0, 0, 90],
+						"2.0": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "a-wing_shutdown"
+				},
+				"0.1": {
+					"effect": "a-wing_canopy"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.low_damage": {
+			"loop": true,
+			"particle_effects": {
+				"0.0": {
+					"effect": "smoke_damage",
+					"locator": "mainbody"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.high_damage": {
+			"loop": true,
+			"animation_length": 0.91667,
+			"particle_effects": {
+				"0.0": {
+					"effect": "high_damage",
+					"locator": "mainbody"
+				},
+				"0.0417": {
+					"effect": "low_damage",
+					"locator": "leftstrut"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.exploding": {
+			"animation_length": 1,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":{"0.0":[0,0,"-(Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"],"0.1667":[0,0,"-(-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90))"]}},
+				"swl_leftcannon_1": {"rotation":{"0.0":[0,0,"-(Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"],"0.1667":[0,0,"-(-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90))"]}},
+				"righttopwing": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, -10, 15]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.2083": [-12.17, 28.83, 0],
+						"0.25": [-29, 13, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.0833": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"rightbottomwing": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [16.01665, -17.47472, -53.33329]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [4.67, -24, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"lefttopwing": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.1667": [13.02441, -19.41023, -55.8807],
+						"0.25": [6.94134, -22.54299, -27.24099]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [21.83, 24.33, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"leftbottomwing": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.1667": [11.66471, -18.80356, 56.76688],
+						"0.25": [29.1361, -15.85569, 40.33609]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.1667": [9.33, -18, 0],
+						"0.25": [14, -6, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"mainbody": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [4.4534, 25.09671, 14.60086]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, 0, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"cockpitpanel": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, 0, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"sphere4": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [4.9792, -11.37322, -31.03052]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [-4, 0, -3]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"rearlights": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-15.50409, -14.47751, -31.03287]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [-4, 0, 30]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"sphere3": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-12.5, -17.5, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, -2, 14]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"forwardblasters": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [7.86023, 16.68157, 22.2945]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [5, 0, -13]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"hatchframe": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-15, 0, -12.5]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [0, 3, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"Hatch": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [-37.2543, -35.72581, -37.0762]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.25": [-7, 1, 9]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"Cockpitwindow": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2083": [32.31342, 31.76811, 7.87763]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.2083": [6, 0, -14],
+						"0.3333": [14, 0, -23]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.2083": [1, 1, 1],
+						"0.25": [0, 0, 0]
+					}
+				},
+				"rightcrossbar": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2083": [0, 22.5, 17.5]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.2083": [-10, -4, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.2083": [0, 0, 0]
+					}
+				},
+				"leftcrossbar": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2083": [14, -11, 21]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.2083": [0, 0, 0]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.1667": [1, 1, 1],
+						"0.2083": [0, 0, 0]
+					}
+				},
+				"main": {
+					"rotation": {
+						"0.0": [0, 0, "Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90"],
+						"0.1667": [0, 0, "-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "explode_damage",
+					"locator": "center"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.marked": {
+			"loop": true,
+			"animation_length": 4,
+			"particle_effects": {
+				"0.0": {
+					"effect": "marker",
+					"locator": "center"
+				}
+			}
+		},
+		"animation.y-wing_clone-era.landed": {
+			"loop": true,
+			"bones": {
+				"Hatch": {
+					"rotation": [-90, 0, 0]
+				}
+			}
+		},
+		"animation.y-wing_clone-era.fly": {
+			"loop": true,
+			"bones": {
+				"speed2": {
+					"scale": 1
+				}
+			}
+		},
+		"animation.y-wing_clone-era_y-wing_clone-era_projectile.shoot": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.4167,
+			"sound_effects": {
+				"0.0": {
+					"effect": "x-wing_shoot"
+				},
+				"0.3333": {
+					"effect": "x-wing_shoot"
+				}
+			},
+			"particle_effects": {}
+		}
+	}
+}

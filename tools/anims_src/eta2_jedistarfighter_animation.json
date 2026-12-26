@@ -1,0 +1,678 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.eta2_jedistarfighter.flying_close": {
+			"loop": true,
+			"animation_length": 0.76,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_rightcannon_2": {"rotation":["-(v.smooth_x)",0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_leftcannon_2": {"rotation":["-(v.smooth_x)",0,0]},
+				"sw_pitch": {
+					"rotation": ["v.smooth_x", 0, 0] }, "main": {
+					"rotation": [0, 0, "Math.max(-80, Math.min(80, v.smooth_yaw))"]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "eta2_starfighter_interior"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.flying_far": {
+			"loop": true,
+			"animation_length": 0.94,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_rightcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-(Math.max(-80, Math.min(80, v.smooth_yaw)))"]},
+				"swl_leftcannon_2": {"rotation":["-(query.target_x_rotation)",0,0]},
+				"sw_pitch": {
+					"rotation": ["query.target_x_rotation", 0, 0] }, "main": {
+					"rotation": [0, 0, "Math.max(-80, Math.min(80, v.smooth_yaw))"]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "eta2_starfighter_exterior"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.crashing": {
+			"loop": true,
+			"animation_length": 0.95833,
+			"bones": {
+				"swl_rightcannon_0": {"rotation":[-10,0,0]},
+				"swl_rightcannon_1": {"rotation":[0,0,"-((Math.abs(query.anim_time * 93) *4.045))"]},
+				"swl_leftcannon_0": {"rotation":[-10,0,0]},
+				"swl_leftcannon_1": {"rotation":[0,0,"-((Math.abs(query.anim_time * 93) *4.045))"]},
+				"main": {
+					"rotation": [10, 0, "(Math.abs(query.anim_time * 93) *4.045)"]
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "high_damage",
+					"locator": "mainbody"
+				},
+				"0.0417": {
+					"effect": "high_damage",
+					"locator": "leftstrut"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.setup": {
+			"animation_length": 3,
+			"bones": {
+				"rightArm": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.125": [-15, 0, 0],
+						"0.2083": [-15, 0, 0],
+						"0.5": [-47.43351, -11.2261, 68.41075],
+						"0.6667": [-15, 0, 0],
+						"0.9583": [-47.43351, -11.2261, 68.41075],
+						"1.0417": [-15, 0, 0],
+						"1.25": [0, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 1, 0],
+						"0.2083": [2.8, 1, -5.5],
+						"1.0": [2.8, 1, -5.5],
+						"1.0417": [2.2, -0.5, -3.7],
+						"1.0833": [2.2, -0.5, -4.8],
+						"1.25": [0, 0, 0]
+					}
+				},
+				"leftArm": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.75": [-20, 0, 0],
+						"0.9167": [-20, 0, 0],
+						"1.0417": [-20, 0, 0],
+						"1.2083": [-20, 0, 0],
+						"1.5": [0, 0, 0]
+					},
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.75": [-1, 0, -4],
+						"0.9167": [-2, -1, -5],
+						"1.0417": [-1, -2, -4],
+						"1.2083": [-2, -2.4, -4.1625],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"center_console": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"shield_scanner": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"radar_scanner": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"shield_level": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"speed": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": ["0.4 * (0.6 * q.health/q.max_health)", 1, 1]
+					}
+				},
+				"speed2": {
+					"scale": {
+						"1.0": [0, 0, 0],
+						"1.0417": [0, 0, 0]
+					}
+				},
+				"shield_levels2": {
+					"scale": {
+						"0.0": [0, 0, 0],
+						"1.0": [0, 0, 0],
+						"1.0417": [1, 1, 1]
+					}
+				},
+				"blasterheatbar": {
+					"rotation": {
+						"1.0": [180, 0, 0],
+						"1.0833": [0, 0, 0],
+						"1.1667": [180, 0, 0],
+						"1.25": [0, 0, 0]
+					},
+					"position": {
+						"1.2917": [0, 0, 0],
+						"1.5": [2.3, 0, 0]
+					},
+					"scale": {
+						"1.25": [1, 1, 1],
+						"1.2917": [1, 1, 1],
+						"1.5": [0, 1, 1]
+					}
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"canopy": {
+					"rotation": {
+						"0.6667": [-90, 0, 0],
+						"2.375": [0, 0, 0]
+					}
+				},
+				"R4": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, -90, 0],
+						"1.0": [0, -90, 0],
+						"1.5": [0, 0, 0],
+						"2.0": [0, 90, 0],
+						"2.5": [0, 90, 0],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"rightengine_flame": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, 6],
+						"0.625": [0, 0, 4.8]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 1, 0.4167],
+						"0.625": [1, 1, 0.6597]
+					}
+				},
+				"leftengine_flame": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, 6],
+						"0.625": [0, 0, 4.8]
+					},
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 1, 0.4167],
+						"0.625": [1, 1, 0.6597]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "eta2_starfighter_startup"
+				},
+				"0.5": {
+					"effect": "a-wing_canopy"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.off": {
+			"loop": true,
+			"bones": {
+				"center_console": {
+					"scale": 0
+				},
+				"shield_scanner": {
+					"scale": 0
+				},
+				"radar_scanner": {
+					"scale": 0
+				},
+				"shield_level": {
+					"scale": 0
+				},
+				"shield_levels": {
+					"scale": 0
+				},
+				"speed": {
+					"scale": 0
+				},
+				"speed2": {
+					"scale": 0
+				},
+				"blasterheatbar": {
+					"rotation": [180, 0, 0]
+				},
+				"shield_levels2": {
+					"scale": 0
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"canopy": {
+					"rotation": [-90, 0, 0]
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.parked_off": {
+			"animation_length": 5.1,
+			"bones": {
+				"center_console": {
+					"scale": 0
+				},
+				"shield_scanner": {
+					"scale": 0
+				},
+				"radar_scanner": {
+					"scale": 0
+				},
+				"shield_level": {
+					"scale": 0
+				},
+				"shield_levels": {
+					"scale": 0
+				},
+				"speed": {
+					"scale": 0
+				},
+				"speed2": {
+					"scale": 0
+				},
+				"blasterheatbar": {
+					"rotation": [180, 0, 0]
+				},
+				"shield_levels2": {
+					"scale": 0
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"canopy": {
+					"rotation": {
+						"0.3": [0, 0, 0],
+						"2.0": [-90, 0, 0]
+					}
+				},
+				"rightengine_flame": {
+					"position": {
+						"0.0": [0, 0, 4.8],
+						"0.3": [0, 0, 4.8],
+						"0.4": [0, 0, 1.8]
+					},
+					"scale": {
+						"0.0": [1, 1, 0.6597],
+						"0.3": [1, 1, 1],
+						"0.4": [0, 0, 0]
+					}
+				},
+				"leftengine_flame": {
+					"position": {
+						"0.0": [0, 0, 4.8],
+						"0.3": [0, 0, 4.8],
+						"0.4": [0, 0, 1.8]
+					},
+					"scale": {
+						"0.0": [1, 1, 0.6597],
+						"0.3": [1, 1, 1],
+						"0.4": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "a-wing_shutdown"
+				},
+				"0.1": {
+					"effect": "a-wing_canopy"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.low_damage": {
+			"loop": true,
+			"particle_effects": {
+				"0.0": {
+					"effect": "smoke_damage",
+					"locator": "mainbody"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.high_damage": {
+			"loop": true,
+			"animation_length": 0.91667,
+			"particle_effects": {
+				"0.0": {
+					"effect": "high_damage",
+					"locator": "mainbody"
+				},
+				"0.0417": {
+					"effect": "low_damage",
+					"locator": "leftstrut"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.exploding": {
+			"animation_length": 1,
+			"bones": {
+				"swl_rightcannon_1": {"rotation":{"0.0":[0,0,"-(Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"],"0.1667":[0,0,"-(-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90))"]}},
+				"swl_leftcannon_1": {"rotation":{"0.0":[0,0,"-(Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"],"0.1667":[0,0,"-(-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90))"]}},
+				"main": {
+					"rotation": {
+						"0.0": [0, 0, "Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90"],
+						"0.1667": [0, 0, "-12.5 + (Math.min(Math.sqrt(Math.max(0, query.anim_time * 20 - 0.5) / 20 * 1.6), 1) * -90)"]
+					}
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "explode_damage",
+					"locator": "center"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.on": {
+			"loop": true,
+			"animation_length": 1.236,
+			"bones": {
+				"blasterheatbar": {
+					"scale": ["1 * query.property('fighter:heat')/8", 1, 1]
+				},
+				"speed": {
+					"scale": ["0.45 * (0.55 * q.health/q.max_health)", 1, 1]
+				},
+				"speed2": {
+					"scale": ["0.45 + (0.55 * q.health/q.max_health)", 1, 1]
+				},
+				"shield_levels2": {
+					"scale": ["0.4 + v.smooth_ground_speed/28", 1, 1]
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"rightengine_flame": {
+					"position": [0, 0, 4.8],
+					"scale": [1, 1, 0.6597]
+				},
+				"leftengine_flame": {
+					"position": [0, 0, 4.8],
+					"scale": [1, 1, 0.6597]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "eta2_starfighter_idle"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.s_wing_opening": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 3.625,
+			"bones": {
+				"R4": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, -67.5, 0],
+						"1.0": [0, -67.5, 0],
+						"1.2917": [0, -51.11, 0],
+						"1.75": [0, -51.11, 0],
+						"2.2917": [0, 56.95, 0],
+						"2.5417": [0, 56.95, 0],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"upperrightwing": {
+					"rotation": {
+						"0.75": [0, 0, 0],
+						"2.9167": [0, 0, -67.5]
+					}
+				},
+				"lowerrightwing": {
+					"rotation": {
+						"0.75": [0, 0, 0],
+						"2.9167": [0, 0, 67.5]
+					}
+				},
+				"upperleftwing": {
+					"rotation": {
+						"0.75": [0, 0, 0],
+						"2.9167": [0, 0, 67.5]
+					}
+				},
+				"lowerleftwing": {
+					"rotation": {
+						"0.75": [0, 0, 0],
+						"2.9167": [0, 0, -67.5]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "x-wing_wings_open"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.s_wing_open": {
+			"loop": "hold_on_last_frame",
+			"bones": {
+				"topleftwing": {
+					"rotation": [0, 0, -10]
+				},
+				"toprightwing": {
+					"rotation": [0, 0, 10]
+				},
+				"bottomleftwing": {
+					"rotation": [0, 0, 10]
+				},
+				"bottomrightwing": {
+					"rotation": [0, 0, -10]
+				},
+				"r2_head": {
+					"rotation": [0, 180, 0]
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, -67.5]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, 67.5]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, 67.5]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, -67.5]
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.s_wing_closing": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 3.58333,
+			"bones": {
+				"topleftwing": {
+					"rotation": {
+						"0.75": [0, 0, -10],
+						"2.7917": [0, 0, 0]
+					}
+				},
+				"toprightwing": {
+					"rotation": {
+						"0.75": [0, 0, 10],
+						"2.7917": [0, 0, 0]
+					}
+				},
+				"bottomleftwing": {
+					"rotation": {
+						"0.75": [0, 0, 10],
+						"2.7917": [0, 0, 0]
+					}
+				},
+				"bottomrightwing": {
+					"rotation": {
+						"0.75": [0, 0, -10],
+						"2.7917": [0, 0, 0]
+					}
+				},
+				"r2_head": {
+					"rotation": {
+						"0.0": [0, 180, 0],
+						"0.5417": [0, 56.95, 0],
+						"1.0": [0, 56.95, 0],
+						"1.5": [0, -51.11, 0],
+						"2.0417": [0, -51.11, 0],
+						"2.25": [0, -67.5, 0],
+						"2.4167": [0, -67.5, 0],
+						"2.6667": [0, 0, 0]
+					}
+				},
+				"R4": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [0, -67.5, 0],
+						"1.0": [0, -67.5, 0],
+						"1.2917": [0, -51.11, 0],
+						"1.75": [0, -51.11, 0],
+						"2.2917": [0, 56.95, 0],
+						"2.5417": [0, 56.95, 0],
+						"3.0": [0, 0, 0]
+					}
+				},
+				"upperrightwing": {
+					"rotation": {
+						"0.5": [0, 0, -67.5],
+						"2.875": [0, 0, 0]
+					}
+				},
+				"lowerrightwing": {
+					"rotation": {
+						"0.5": [0, 0, 67.5],
+						"2.875": [0, 0, 0]
+					}
+				},
+				"upperleftwing": {
+					"rotation": {
+						"0.5": [0, 0, 65],
+						"2.875": [0, 0, 0]
+					}
+				},
+				"lowerleftwing": {
+					"rotation": {
+						"0.5": [0, 0, -67.5],
+						"2.875": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "x-wing_wings_close"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.s_wing_closed": {
+			"loop": "hold_on_last_frame",
+			"bones": {
+				"topleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"toprightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"bottomleftwing": {
+					"rotation": [0, 0, 0]
+				},
+				"bottomrightwing": {
+					"rotation": [0, 0, 0]
+				},
+				"r2_head": {
+					"rotation": [0, 0, 0]
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.marked": {
+			"loop": true,
+			"animation_length": 4,
+			"particle_effects": {
+				"0.0": {
+					"effect": "marker",
+					"locator": "center"
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.landed": {
+			"loop": true,
+			"bones": {
+				"Hatch": {
+					"rotation": [-90, 0, 0]
+				},
+				"upperrightwing": {
+					"rotation": [0, 0, 67.5]
+				},
+				"lowerrightwing": {
+					"rotation": [0, 0, -70]
+				},
+				"upperleftwing": {
+					"rotation": [0, 0, -67.5]
+				},
+				"lowerleftwing": {
+					"rotation": [0, 0, 70]
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter.fly": {
+			"loop": true,
+			"bones": {
+				"speed2": {
+					"scale": 1
+				}
+			}
+		},
+		"animation.eta2_jedistarfighter_eta2_jedistarfighter_projectile.shoot": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 2.3333,
+			"sound_effects": {
+				"0.0": {
+					"effect": "tie_fighter_shoot"
+				},
+				"0.3333": {
+					"effect": "tie_fighter_shoot"
+				}
+			},
+			"particle_effects": {}
+		}
+	}
+}

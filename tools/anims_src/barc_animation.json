@@ -1,0 +1,87 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.barc.drive": {
+			"loop": true,
+			"animation_length": 0.5,
+			"bones": {
+				"right_steering": {
+					"rotation": ["variable.steering * -0.1", 0, 0]
+				},
+				"left_steering": {
+					"rotation": ["variable.steering * 0.1", 0, 0]
+				},
+				"barc": {
+					"rotation": [0, 0, 0]
+				},
+				"front_right_flap": {
+					"rotation": [0, "variable.steering * 0.2", 0]
+				},
+				"front_left_flap": {
+					"rotation": [0, "variable.steering * 0.2", 0]
+				},
+				"rear_right_flap": {
+					"rotation": [0, "variable.steering * 0.2", 0]
+				},
+				"rear_left_flap": {
+					"rotation": [0, "variable.steering * 0.2", 0]
+				},
+				"steering": {
+					"rotation": ["query.ground_speed * 1.0", 0, 0]
+				},
+				"front_right_flap_speed": {
+					"rotation": [0, "query.ground_speed * 0.3", 0]
+				},
+				"front_left_flap_speed": {
+					"rotation": [0, "query.ground_speed * -0.3", 0]
+				},
+				"rear_right_flap_speed": {
+					"rotation": [0, "query.ground_speed * 0.3", 0]
+				},
+				"rear_left_flap_speed": {
+					"rotation": [0, "query.ground_speed * -0.3", 0]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "speederbike_loop"
+				}
+			}
+		},
+		"animation.barc.drive2": {
+			"loop": true,
+			"bones": {
+				"left_handlebar": {
+					"rotation": [-27.5, 0, 0]
+				},
+				"left_control_brace": {
+					"rotation": [23.61716, -5.4796, -2.44789]
+				},
+				"left_handle": {
+					"rotation": [35, 0, 0]
+				},
+				"right_handlebar": {
+					"rotation": [-27.5, 0, 0]
+				},
+				"right_handle": {
+					"rotation": [35, 0, 0]
+				},
+				"right_control_brace": {
+					"rotation": [23.61716, 5.4796, -2.44789]
+				},
+				"exhaust_flaps": {
+					"rotation": ["query.modified_distance_moved * 20", 0, 0]
+				},
+				"speeder": {
+					"rotation": [0, 0, "variable.steering * -0.1"]
+				},
+				"left_exhaust_flap": {
+					"rotation": ["variable.steering * 0.2", 0, 0]
+				},
+				"right_exhaust_flap": {
+					"rotation": ["variable.steering * -0.2", 0, 0]
+				}
+			}
+		}
+	}
+}

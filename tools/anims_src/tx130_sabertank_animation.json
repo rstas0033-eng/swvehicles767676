@@ -1,0 +1,174 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.tx130_sabertank.drive2": {
+			"loop": true,
+			"bones": {
+				"left_handlebar": {
+					"rotation": [-27.5, 0, 0]
+				},
+				"left_control_brace": {
+					"rotation": [23.61716, -5.4796, -2.44789]
+				},
+				"left_handle": {
+					"rotation": [35, 0, 0]
+				},
+				"right_handlebar": {
+					"rotation": [-27.5, 0, 0]
+				},
+				"right_handle": {
+					"rotation": [35, 0, 0]
+				},
+				"right_control_brace": {
+					"rotation": [23.61716, 5.4796, -2.44789]
+				},
+				"exhaust_flaps": {
+					"rotation": ["query.modified_distance_moved * 20", 0, 0]
+				},
+				"speeder": {
+					"rotation": [0, 0, "variable.steering * -0.1"]
+				},
+				"left_exhaust_flap": {
+					"rotation": ["variable.steering * 0.2", 0, 0]
+				},
+				"right_exhaust_flap": {
+					"rotation": ["variable.steering * -0.2", 0, 0]
+				}
+			}
+		},
+		"animation.tx130_sabertank.general": {
+			"loop": true
+		},
+		"animation.tx130_sabertank.molang-drive": {
+			"loop": true,
+			"bones": {
+				"right_steering": {
+					"rotation": ["variable.steering * -0.1", 0, 0]
+				},
+				"left_steering": {
+					"rotation": ["variable.steering * 0.1", 0, 0]
+				},
+				"throttle": {
+					"rotation": ["query.ground_speed * -1.0", 0, 0]
+				},
+				"body": {
+					"position": [0, "0 +(math.cos(query.ground_speed * 216.34 + 320) * -0.5)", 0]
+				},
+				"mainbody": {
+					"rotation": ["-1 +(math.cos(query.ground_speed * 216.34 + 320) * -0.5)", 0, 0]
+				},
+				"gunmount": {
+					"rotation": ["-0 +(math.cos(query.ground_speed * 216.34 + 320) * -1.0)", 0, 0]
+				},
+				"right_upperleg": {
+					"rotation": ["-40 +(math.cos(query.ground_speed * 108.17 + 180) * -45.0)", 0, 0]
+				},
+				"right_midleg": {
+					"rotation": ["-12.5 +(math.cos(query.ground_speed * 108.17 + 90) * 20.0)", 0, 0]
+				},
+				"right_lowerleg": {
+					"rotation": ["17.5 +(math.cos(query.ground_speed * 108.17 + 180) * 20.0)", 0, 0]
+				},
+				"right_foot": {
+					"rotation": ["-30 +(math.cos(query.ground_speed * 108.17 + 180) * -40)", 0, 0]
+				},
+				"left_upperleg": {
+					"rotation": ["50 +(math.cos(query.ground_speed * 108.17 + 180) * 45.0)", 0, 0]
+				},
+				"left_midleg": {
+					"rotation": ["-12.5 +(math.cos(query.ground_speed * 108.17 + 90) * -20)", 0, 0]
+				},
+				"left_lowerleg": {
+					"rotation": ["-25 +(math.cos(query.ground_speed * 108.17 + 180) * -20.0)", 0, 0]
+				},
+				"left_foot": {
+					"rotation": ["50 +(math.cos(query.ground_speed * 108.17 + 180) * 40)", 0, 0]
+				},
+				"antenna": {
+					"rotation": ["-0 +(math.cos(query.ground_speed * 216.34 + 320) * 4.0)", 0, 0]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "tx130_sabertank_step"
+				}
+			}
+		},
+		"animation.tx130_sabertank.drive": {
+			"loop": true,
+			"animation_length": 3.4583,
+			"bones": {
+				"rear_hatch": {
+					"rotation": [-115, 0, 0]
+				},
+				"top_hatch": {
+					"rotation": [180, 0, 0]
+				},
+				"left_forward_window": {
+					"rotation": [77.4058, 18.8608, 25.9374],
+					"position": [-0.2, 0, 0]
+				},
+				"right_forward_window": {
+					"rotation": [77.4057, -18.8608, -25.9374],
+					"position": [-0.2, 0, 0]
+				},
+				"topseat_backrest": {
+					"rotation": [105, 0, 0]
+				},
+				"topseat_seat": {
+					"rotation": [-107.5, 0, 0]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "tx130_on"
+				}
+			}
+		},
+		"animation.tx130_sabertank.still": {
+			"loop": true,
+			"animation_length": 3.4583,
+			"bones": {
+				"rear_hatch": {
+					"rotation": [-115, 0, 0]
+				},
+				"top_hatch": {
+					"rotation": [180, 0, 0]
+				},
+				"left_forward_window": {
+					"rotation": [77.4058, 18.8608, 25.9374],
+					"position": [-0.2, 0, 0]
+				},
+				"right_forward_window": {
+					"rotation": [77.4057, -18.8608, -25.9374],
+					"position": [-0.2, 0, 0]
+				},
+				"topseat_backrest": {
+					"rotation": [105, 0, 0]
+				},
+				"topseat_seat": {
+					"rotation": [-107.5, 0, 0]
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "tx130_on"
+				}
+			}
+		},
+		"animation.tx130_sabertank.unmounted": {
+			"loop": true,
+			"bones": {
+				"rear_hatch": {
+					"rotation": [0, 0, 0]
+				},
+				"window_lever": {
+					"rotation": [90, 0, 0]
+				},
+				"window_lever2": {
+					"rotation": [90, 0, 0]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,332 @@
+{
+ "bomb": {
+  "subtitle": "subtitles.swvehicles.bomb",
+  "sounds": [
+   "swvehicles:bomb"
+  ]
+ },
+ "close": {
+  "subtitle": "subtitles.swvehicles.close",
+  "sounds": [
+   "swvehicles:close"
+  ]
+ },
+ "engine_arc170": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_arc170"
+  ]
+ },
+ "engine_atrt": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_atrt"
+  ]
+ },
+ "engine_barc": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_barc"
+  ]
+ },
+ "engine_eta2": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_eta2"
+  ]
+ },
+ "engine_gunship": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_gunship"
+  ]
+ },
+ "engine_juggernaut": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_juggernaut"
+  ]
+ },
+ "engine_laat": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_laat"
+  ]
+ },
+ "engine_tx130": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_tx130"
+  ]
+ },
+ "engine_ywing": {
+  "subtitle": "subtitles.swvehicles.engine",
+  "sounds": [
+   "swvehicles:engine_ywing"
+  ]
+ },
+ "fire_arc170": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_arc170"
+  ]
+ },
+ "fire_atrt": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_atrt"
+  ]
+ },
+ "fire_barc": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_barc"
+  ]
+ },
+ "fire_eta2": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_eta2"
+  ]
+ },
+ "fire_gunship": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_gunship"
+  ]
+ },
+ "fire_juggernaut": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_juggernaut"
+  ]
+ },
+ "fire_laat": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_laat"
+  ]
+ },
+ "fire_tx130": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_tx130"
+  ]
+ },
+ "fire_ywing": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_ywing"
+  ]
+ },
+ "open": {
+  "subtitle": "subtitles.swvehicles.open",
+  "sounds": [
+   "swvehicles:open"
+  ]
+ },
+ "overheat": {
+  "subtitle": "subtitles.swvehicles.overheat",
+  "sounds": [
+   "swvehicles:overheat"
+  ]
+ },
+ "torpedo": {
+  "subtitle": "subtitles.swvehicles.torpedo",
+  "sounds": [
+   "swvehicles:torpedo"
+  ]
+ },
+ "fire_dc15s": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_dc15s"
+  ]
+ },
+ "voice_contact0": {
+  "subtitle": "subtitles.swvehicles.voice_contact0",
+  "sounds": [
+   "swvehicles:voice_contact0"
+  ]
+ },
+ "voice_contact1": {
+  "subtitle": "subtitles.swvehicles.voice_contact1",
+  "sounds": [
+   "swvehicles:voice_contact1"
+  ]
+ },
+ "voice_reload0": {
+  "subtitle": "subtitles.swvehicles.voice_reload0",
+  "sounds": [
+   "swvehicles:voice_reload0"
+  ]
+ },
+ "voice_reload1": {
+  "subtitle": "subtitles.swvehicles.voice_reload1",
+  "sounds": [
+   "swvehicles:voice_reload1"
+  ]
+ },
+ "voice_hurt0": {
+  "subtitle": "subtitles.swvehicles.voice_hurt0",
+  "sounds": [
+   "swvehicles:voice_hurt0"
+  ]
+ },
+ "voice_hurt1": {
+  "subtitle": "subtitles.swvehicles.voice_hurt1",
+  "sounds": [
+   "swvehicles:voice_hurt1"
+  ]
+ },
+ "voice_armor0": {
+  "subtitle": "subtitles.swvehicles.voice_armor0",
+  "sounds": [
+   "swvehicles:voice_armor0"
+  ]
+ },
+ "voice_kill0": {
+  "subtitle": "subtitles.swvehicles.voice_kill0",
+  "sounds": [
+   "swvehicles:voice_kill0"
+  ]
+ },
+ "voice_kill1": {
+  "subtitle": "subtitles.swvehicles.voice_kill1",
+  "sounds": [
+   "swvehicles:voice_kill1"
+  ]
+ },
+ "voice_ack0": {
+  "subtitle": "subtitles.swvehicles.voice_ack0",
+  "sounds": [
+   "swvehicles:voice_ack0"
+  ]
+ },
+ "voice_ack1": {
+  "subtitle": "subtitles.swvehicles.voice_ack1",
+  "sounds": [
+   "swvehicles:voice_ack1"
+  ]
+ },
+ "voice_ack2": {
+  "subtitle": "subtitles.swvehicles.voice_ack2",
+  "sounds": [
+   "swvehicles:voice_ack2"
+  ]
+ },
+ "voice_heal0": {
+  "subtitle": "subtitles.swvehicles.voice_heal0",
+  "sounds": [
+   "swvehicles:voice_heal0"
+  ]
+ },
+ "voice_talk0_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk0_0",
+  "sounds": [
+   "swvehicles:voice_talk0_0"
+  ]
+ },
+ "voice_talk0_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk0_1",
+  "sounds": [
+   "swvehicles:voice_talk0_1"
+  ]
+ },
+ "voice_talk1_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk1_0",
+  "sounds": [
+   "swvehicles:voice_talk1_0"
+  ]
+ },
+ "voice_talk1_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk1_1",
+  "sounds": [
+   "swvehicles:voice_talk1_1"
+  ]
+ },
+ "voice_talk2_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk2_0",
+  "sounds": [
+   "swvehicles:voice_talk2_0"
+  ]
+ },
+ "voice_talk2_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk2_1",
+  "sounds": [
+   "swvehicles:voice_talk2_1"
+  ]
+ },
+ "voice_talk3_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk3_0",
+  "sounds": [
+   "swvehicles:voice_talk3_0"
+  ]
+ },
+ "voice_talk3_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk3_1",
+  "sounds": [
+   "swvehicles:voice_talk3_1"
+  ]
+ },
+ "voice_talk4_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk4_0",
+  "sounds": [
+   "swvehicles:voice_talk4_0"
+  ]
+ },
+ "voice_talk4_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk4_1",
+  "sounds": [
+   "swvehicles:voice_talk4_1"
+  ]
+ },
+ "voice_talk5_0": {
+  "subtitle": "subtitles.swvehicles.voice_talk5_0",
+  "sounds": [
+   "swvehicles:voice_talk5_0"
+  ]
+ },
+ "voice_talk5_1": {
+  "subtitle": "subtitles.swvehicles.voice_talk5_1",
+  "sounds": [
+   "swvehicles:voice_talk5_1"
+  ]
+ },
+ "fire_dc15a": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_dc15a"
+  ]
+ },
+ "fire_westarm5": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_westarm5"
+  ]
+ },
+ "fire_dc17": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_dc17"
+  ]
+ },
+ "fire_dc17_dual": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_dc17_dual"
+  ]
+ },
+ "fire_westar35": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_westar35"
+  ]
+ },
+ "fire_westar35_dual": {
+  "subtitle": "subtitles.swvehicles.fire",
+  "sounds": [
+   "swvehicles:fire_westar35_dual"
+  ]
+ }
+}
